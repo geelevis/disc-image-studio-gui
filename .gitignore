@@ -1,0 +1,15 @@
+# Generated disc images and test media
+*.iso
+*.wav
+*.cue
+*.iso.json
+*.wav.json
+dolphins.png
+
+# Backups and Python cache
+*.bak
+__pycache__/
+*.pyc
+
+# Large upstream binary (attach to GitHub Releases instead)
+disc-image-studio

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Disc Image Studio
+Comment=Create and burn visual CD, DVD, and Blu-ray disc images
+Exec=/home/levi/disc-image-studio-gui/run.sh
+Path=/home/levi/disc-image-studio-gui
+Icon=media-optical
+Terminal=false
+Categories=AudioVideo;DiscBurning;Utility;
+StartupNotify=true
